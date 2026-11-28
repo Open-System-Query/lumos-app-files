@@ -1,0 +1,18 @@
+{
+  "id": "files",
+  "name": "Files",
+  "version": "1.0.0",
+  "category": "Utilities",
+  "brandHex": "#B5791E",
+  "permissions": [
+    "StorageFiles",
+    "StorageMedia"
+  ],
+  "services": [
+    "ILumosStorageService",
+    "ILumosDisplayService",
+    "ILumosSystemService"
+  ],
+  "sdk": "OpenSystemQuery.LUMOS.Sdk >= 1.0.0",
+  "registrar": "LUMOS.App.Files.AppModule"
+}
